@@ -7,3 +7,4 @@ $ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d myd
 Create pg db
 $ psql
 $ CREATE DATABASE mydb;
+$ \q
