@@ -1,10 +1,35 @@
-Download heroku database 
+# React
+### Get react's actual event
+`e.nativeEvent`
 
-$ heroku pg:backups:capture
-$ heroku pg:backups:download
-$ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump
+# Sequelize
+### Create new model
+`node_modules/.bin/sequelize model:create --name User --attributes uid:string,facebookId:integer`
+### Run migration
+`node_modules/.bin/sequelize db:migrate`
+### Undo migration
+`node_modules/.bin/sequelize db:migrate:undo`
 
-Create pg db
-$ psql
-$ CREATE DATABASE mydb;
-$ \q
+# Local host forwarding
+`~/Downloads/ngrok http 3000`
+
+# Heroku
+### Download heroku database 
+
+`$ heroku pg:backups:capture`
+`$ heroku pg:backups:download`
+`$ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump`
+
+# Sidekiq
+### Clear sidekiq queue
+`Sidekiq.redis {|r| r.flushall}`
+
+# Rails
+### Precompile rails assets locally
+`rake assets:precompile`
+
+# Postgres
+### Create pg db
+`$ psql`
+`$ CREATE DATABASE mydb;`
+`$ \q`
