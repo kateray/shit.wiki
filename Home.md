@@ -2,6 +2,10 @@
 ### Get react's actual event
 `e.nativeEvent`
 
+# Node
+### Install node module for dev env
+`npm install babel-loader --save-dev`
+
 # Sequelize
 ### Get it started
 `npm install sequelize --save`
