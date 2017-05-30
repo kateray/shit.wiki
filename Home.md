@@ -1,6 +1,8 @@
 # React
 ### Get react's actual event
 `e.nativeEvent`
+### Write callback directly in view code
+`onClick={() => {this.props.onDelete(this.props.data.uid)}}`
 
 # Node
 ### Install node module for dev env
