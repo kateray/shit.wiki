@@ -3,6 +3,10 @@
 `e.nativeEvent`
 
 # Sequelize
+### Get it started
+`npm install sequelize --save`
+`npm install -g sequelize-cli`
+`sequelize init`
 ### Create new model
 `node_modules/.bin/sequelize model:create --name User --attributes uid:string,facebookId:integer`
 ### Run migration
