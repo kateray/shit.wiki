@@ -19,6 +19,8 @@
 `node_modules/.bin/sequelize db:migrate`
 ### Undo migration
 `node_modules/.bin/sequelize db:migrate:undo`
+### query
+`Mix.findAll().then(function(mixes)=>{console.log(mixes)})`
 
 # Local host forwarding
 `~/Downloads/ngrok http 3000`
