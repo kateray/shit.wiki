@@ -20,7 +20,8 @@
 ### Undo migration
 `node_modules/.bin/sequelize db:migrate:undo`
 ### query
-`Mix.findAll().then(function(mixes)=>{console.log(mixes)})`
+`User.findAll().then((users)=>{console.log(users)})`
+`Mix.count().then(c=>{console.log("there are " + c + " mixes")})`
 
 # Local host forwarding
 `~/Downloads/ngrok http 3000`
