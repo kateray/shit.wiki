@@ -15,6 +15,8 @@
 `sequelize init`
 ### Create new model
 `node_modules/.bin/sequelize model:create --name User --attributes uid:string,facebookId:integer`
+### Create migration
+`node_modules/.bin/sequelize migration:create --name add-privacy`
 ### Run migration
 `node_modules/.bin/sequelize db:migrate`
 ### Undo migration
