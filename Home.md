@@ -35,6 +35,9 @@
 `$ heroku pg:backups:download`
 `$ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump`
 
+### Add heroku remote
+`heroku git:remote -a APP-NAME`
+
 ### Run sequelize migrations on heroku
 `$ heroku run sequelize db:migrate --env production -m --app bookshelfwebsite`
 # Sidekiq
