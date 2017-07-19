@@ -1,3 +1,11 @@
+# Command Line
+### Count words in file
+```
+wc -l : Prints the number of lines in a file.
+wc -w : prints the number of words in a file.
+wc -c : Displays the count of bytes in a file.
+```
+
 # React
 ### Get react's actual event
 `e.nativeEvent`
