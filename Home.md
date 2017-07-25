@@ -12,6 +12,10 @@ wc -c : Displays the count of bytes in a file.
 ### Write callback directly in view code
 `onClick={() => {this.props.onDelete(this.props.data.uid)}}`
 
+# Redux
+### Reducer patterns
+[nested objects](https://github.com/kateray/crying/blob/789033945945a4f5c0315cb7665b991b173492bf/src/reducers/pins.js)
+
 # Node
 ### Install node module for dev env
 `npm install babel-loader --save-dev`
