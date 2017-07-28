@@ -5,6 +5,12 @@ wc -l : Prints the number of lines in a file.
 wc -w : prints the number of words in a file.
 wc -c : Displays the count of bytes in a file.
 ```
+### Download & unzip file
+```
+wget FILE_URL
+unzip FILE
+```
+
 
 # React
 ### Get react's actual event
