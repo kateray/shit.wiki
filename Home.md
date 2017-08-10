@@ -10,7 +10,9 @@ wc -c : Displays the count of bytes in a file.
 wget FILE_URL
 unzip FILE
 ```
-
+# Keyboard shortcuts
+### Move full line
+`Ctrl+Cmd+up/down`
 
 # React
 ### Get react's actual event
