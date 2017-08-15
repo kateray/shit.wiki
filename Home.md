@@ -10,6 +10,9 @@ wc -c : Displays the count of bytes in a file.
 wget FILE_URL
 unzip FILE
 ```
+### Copy all file contents including hidden files
+`cp -r ../FOLDER_NAME ./`
+
 # Keyboard shortcuts
 ### Move full line
 `Ctrl+Cmd+up/down`
