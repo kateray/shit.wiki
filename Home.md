@@ -63,12 +63,13 @@ unzip FILE
 
 ### Run sequelize migrations on heroku
 `$ heroku run sequelize db:migrate --env production -m --app bookshelfwebsite`
-# Sidekiq
-### Clear sidekiq queue
-`Sidekiq.redis {|r| r.flushall}`
 
 ### Run a heroku node console
 `heroku run node`
+
+# Sidekiq
+### Clear sidekiq queue
+`Sidekiq.redis {|r| r.flushall}`
 
 # Rails
 ### Precompile rails assets locally
