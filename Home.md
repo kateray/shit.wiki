@@ -67,6 +67,9 @@ unzip FILE
 ### Clear sidekiq queue
 `Sidekiq.redis {|r| r.flushall}`
 
+### Run a heroku node console
+`heroku run node`
+
 # Rails
 ### Precompile rails assets locally
 `rake assets:precompile`
