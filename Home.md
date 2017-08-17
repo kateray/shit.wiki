@@ -1,3 +1,7 @@
+# Git
+### Delete all untracked files (only if you *really* want to)
+`git clean -f`
+
 # Command Line
 ### Count words in file
 ```
