@@ -24,12 +24,19 @@ unzip FILE
 `Ctrl+Cmd+up/down`
 
 # Python
-### VirtualEnv
+### Create new virtualenv
+`mkvirtualenv PROJ_NAME`
+### Exit current virtualenv
+`deactivate`
+### Attach to existing virtualenv (using my [alias](http://newcoder.io/begin/setup-your-machine/))
+`workon PROJ_NAME`
+### Use virtualenv in an IPython notebook
 ```
-mkvirtualenv PROJ_NAME
-deactivate
 workon PROJ_NAME
+pip install ipykernel
+python -m ipykernel install --user --name=PROJ_NAME
 ```
+
 # React
 ### Get react's actual event
 `e.nativeEvent`
