@@ -23,6 +23,13 @@ unzip FILE
 ### Move full line
 `Ctrl+Cmd+up/down`
 
+# Python
+### VirtualEnv
+```
+mkvirtualenv PROJ_NAME
+deactivate
+workon PROJ_NAME
+```
 # React
 ### Get react's actual event
 `e.nativeEvent`
