@@ -12,4 +12,12 @@ extract srt file
 
 extract one frame at 00:00:12.106 into a png file with subtitle
 
-`ffmpeg -i Twin.Peaks.S03E08.mkv -ss 00:00:12.106 -vf subtitles=Twin.Peaks.S03E08.mkv -vframes 1 horrible.png
+`ffmpeg -i Twin.Peaks.S03E08.mkv -ss 00:00:12.106 -vf subtitles=Twin.Peaks.S03E08.mkv -vframes 1 horrible.png`
+
+
+### Manipulate subtitle format
+Most basic way is to use force_style option: https://stackoverflow.com/questions/21363334/how-to-add-font-size-in-subtitles-in-ffmpeg-video-filter/21369850#21369850
+
+But better way is [Aegisub](http://www.aegisub.org/)
+
+https://stackoverflow.com/questions/25870169/how-to-set-background-to-subtitle-in-ffmpeg
