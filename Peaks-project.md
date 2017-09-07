@@ -20,6 +20,9 @@ extract one frame at 00:00:12.106 into a png file with subtitle
 
 `ffmpeg -i Twin.Peaks.S03E08.mkv -vf select='eq(t\,0)+eq(t\,5)' -vsync 0 frames%d.jpg`
 
+# This is what works!!!!
+`ffmpeg -ss 12.33 -i Twin.Peaks.S03E08.mkv -copyts -af asetpts=PTS-12.33/TB -vf ass=out.ass,setpts=PTS-12.33/TB -frames:v 1 out2.jpg`
+
 ### Manipulate subtitle format
 Most basic way is to use force_style option: https://stackoverflow.com/questions/21363334/how-to-add-font-size-in-subtitles-in-ffmpeg-video-filter/21369850#21369850
 
