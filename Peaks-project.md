@@ -29,3 +29,9 @@ Most basic way is to use force_style option: https://stackoverflow.com/questions
 But better way is [Aegisub](http://www.aegisub.org/)
 
 (good post on using aegisub)[https://stackoverflow.com/questions/25870169/how-to-set-background-to-subtitle-in-ffmpeg]
+
+## 
+### sync image file with dreamhost
+`rsync -av --delete image-list.json kraykray@kraykray.dreamhosters.com:~/Peaks`
+
+then after `ssh kraykray.dreamhosters.com -lkraykray`
