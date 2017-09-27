@@ -83,7 +83,9 @@ python -m ipykernel install --user --name=PROJ_NAME
 ### Download heroku database 
 
 `$ heroku pg:backups:capture`
+
 `$ heroku pg:backups:download`
+
 `$ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump`
 
 ### Add heroku remote
@@ -91,6 +93,9 @@ python -m ipykernel install --user --name=PROJ_NAME
 
 ### Run sequelize migrations on heroku
 `$ heroku run sequelize db:migrate --env production -m --app bookshelfwebsite`
+
+### Run sequelize seed on heroku
+`heroku run sequelize db:seed --seed 20170927150515-other-users.js --env production --app cryinginpublic`
 
 ### Run a heroku node console
 `heroku run node`
