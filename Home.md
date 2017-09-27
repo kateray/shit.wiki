@@ -53,8 +53,11 @@ python -m ipykernel install --user --name=PROJ_NAME
 
 # Sequelize
 ### Get it started
+
 `npm install sequelize --save`
+
 `npm install -g sequelize-cli`
+
 `sequelize init`
 ### Create new model
 `node_modules/.bin/sequelize model:create --name User --attributes uid:string,facebookId:integer`
@@ -64,9 +67,14 @@ python -m ipykernel install --user --name=PROJ_NAME
 `node_modules/.bin/sequelize db:migrate`
 ### Undo migration
 `node_modules/.bin/sequelize db:migrate:undo`
+### Generate Seed file
+`node_modules/.bin/sequelize seed:generate --name other-users`
 ### query
 `User.findAll().then((users)=>{console.log(users)})`
+
 `Mix.count().then(c=>{console.log("there are " + c + " mixes")})`
+
+`Pin.findAll({where: {userId: 2}, raw: true}).then((pins) => console.log(pins))`
 
 # Local host forwarding
 `~/Downloads/ngrok http 3000`
