@@ -82,11 +82,9 @@ python -m ipykernel install --user --name=PROJ_NAME
 # Heroku
 ### Download heroku database 
 
-`$ heroku pg:backups:capture`
-
-`$ heroku pg:backups:download`
-
-`$ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump`
+```heroku pg:backups:capture
+heroku pg:backups:download
+pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump```
 
 ### Add heroku remote
 `heroku git:remote -a APP-NAME`
