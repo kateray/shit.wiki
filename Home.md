@@ -76,6 +76,8 @@ python -m ipykernel install --user --name=PROJ_NAME
 
 `Pin.findAll({where: {userId: 2}, raw: true}).then((pins) => console.log(pins))`
 
+`Pin.findAll({where: {userId: }, raw: true}).then((pins) => console.log(pins))`
+
 # Local host forwarding
 `~/Downloads/ngrok http 3000`
 
