@@ -1,9 +1,9 @@
-_Use const & let instead of var_ - ES6 introduced `const` keyword which creates read-only reference to variable (if referring to an object, the object properties can still be reassigned). If you need a value to be changed, use `let`. That [signals that the variable may be reassigned and that it will be only used in the block it's defined in](https://medium.com/@pandeysoni/when-should-use-const-and-let-instead-of-var-in-javascript-ec2c3d7e5ca6), unlike var. These keywords help us get closer to immutability.
+**_Use const & let instead of var_** - ES6 introduced `const` keyword which creates read-only reference to variable (if referring to an object, the object properties can still be reassigned). If you need a value to be changed, use `let`. That [signals that the variable may be reassigned and that it will be only used in the block it's defined in](https://medium.com/@pandeysoni/when-should-use-const-and-let-instead-of-var-in-javascript-ec2c3d7e5ca6), unlike var. These keywords help us get closer to immutability.
 
-_Immutable.js_ - A [JS library](https://facebook.github.io/immutable-js/) that introduces persistent immutable data structures like `List`, `Stack`, `Map`. Makes it easier for components to subscribe to data changes without overhead.
+**_Immutable.js_** - A [JS library](https://facebook.github.io/immutable-js/) that introduces persistent immutable data structures like `List`, `Stack`, `Map`. Makes it easier for components to subscribe to data changes without overhead.
 
-_Arrow functions_ - ES6 syntax that is a shorter function expression and does not bind a new `this` to context, making it useful in React for functions in components
+**_Arrow functions_** - ES6 syntax that is a shorter function expression and does not bind a new `this` to context, making it useful in React for functions in components
 
 ## React
 
-_React PureComponent_ - does a [shallow compare](https://60devs.com/pure-component-in-react.html) on state/props changes, and only then triggers a re-render (rather than all the time)
+**_React PureComponent_** - does a [shallow compare](https://60devs.com/pure-component-in-react.html) on state/props changes, and only then triggers a re-render (rather than all the time)
