@@ -4,6 +4,8 @@
 
 **_Arrow functions_** - ES6 syntax that is a shorter function expression and does not bind a new `this` to context, making it useful in React for functions in components
 
+**_Typescript_** - brings static typing to JS. Adds some overhead, but can help with some developer errors (passing wrong type of param into a function)
+
 ## React & Redux
 
 **_React PureComponent_** - does a [shallow compare](https://60devs.com/pure-component-in-react.html) on state/props changes, and only then triggers a re-render (rather than all the time)
