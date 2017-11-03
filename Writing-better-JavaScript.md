@@ -4,6 +4,8 @@
 
 **_Arrow functions_** - ES6 syntax that is a shorter function expression and does not bind a new `this` to context, making it useful in React for functions in components
 
-## React
+## React & Redux
 
 **_React PureComponent_** - does a [shallow compare](https://60devs.com/pure-component-in-react.html) on state/props changes, and only then triggers a re-render (rather than all the time)
+
+**_Local state is fine_** - not always necessary for everything to pass through complete redux flow. A component can [even have a reducer](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367) in it
