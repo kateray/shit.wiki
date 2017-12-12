@@ -4,6 +4,10 @@
 ### ...and directories
 `git clean -f -d`
 
+# SCSS
+### interpolation
+`#{$sliderWidth}px`
+
 # Command Line
 ### Count words in file
 ```
