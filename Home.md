@@ -26,6 +26,8 @@ unzip FILE
 # Keyboard shortcuts
 ### Move full line
 `Ctrl+Cmd+up/down`
+### Select line (hit multiple times for multiline)
+`⌘-L`
 
 # Python
 ### Create new virtualenv
