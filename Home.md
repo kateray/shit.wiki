@@ -28,6 +28,8 @@ unzip FILE
 `Ctrl+Cmd+up/down`
 ### Select line (hit multiple times for multiline)
 `⌘-L`
+### Delete current line.
+`ctrl + shift + k`
 
 # Python
 ### Create new virtualenv
