@@ -30,6 +30,8 @@ unzip FILE
 `⌘-L`
 ### Delete current line.
 `ctrl + shift + k`
+### Duplicate line
+`Cmd + Shift + D`
 
 # Python
 ### Create new virtualenv
