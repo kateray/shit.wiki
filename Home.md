@@ -32,6 +32,8 @@ unzip FILE
 `ctrl + shift + k`
 ### Duplicate line
 `Cmd + Shift + D`
+### Select all instances of currently selected word
+`Cmd d`
 
 # Python
 ### Create new virtualenv
