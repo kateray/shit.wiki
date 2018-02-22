@@ -23,6 +23,13 @@ unzip FILE
 ### Copy all file contents including hidden files
 `cp -r ../FOLDER_NAME ./`
 
+# Vim
+### cut current line
+`dd`
+### paste
+`p`
+### Insert mode
+`i`
 # Keyboard shortcuts
 ### Move full line
 `Ctrl+Cmd+up/down`
