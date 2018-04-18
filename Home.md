@@ -35,6 +35,8 @@ unzip FILE
 `Ctrl+Cmd+up/down`
 ### Select line (hit multiple times for multiline)
 `⌘-L`
+### Select text to end of current word
+`Shift + Option + Right Arrow`
 ### Delete current line.
 `ctrl + shift + k`
 ### Duplicate line
