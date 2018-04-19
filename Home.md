@@ -23,6 +23,9 @@ unzip FILE
 ### Copy all file contents including hidden files
 `cp -r ../FOLDER_NAME ./`
 
+### Reload shell
+`source ~/.zshrc`
+
 # Vim
 ### cut current line
 `dd`
