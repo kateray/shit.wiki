@@ -46,6 +46,10 @@ unzip FILE
 `Cmd + Shift + D`
 ### Select all instances of currently selected word
 `Cmd d`
+### page down
+`Ctrl-F`
+### page up
+`Ctrl-B`
 
 # Python
 ### Create new virtualenv
