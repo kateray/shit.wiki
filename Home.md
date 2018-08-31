@@ -4,6 +4,13 @@
 ### ...and directories
 `git clean -f -d`
 
+# Docker
+### clean it up
+`docker volume rm $(docker volume ls -qf dangling=true)`
+
+
+`docker system prune -a`
+
 # SCSS
 ### interpolation
 `#{$sliderWidth}px`
