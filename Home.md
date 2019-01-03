@@ -150,3 +150,8 @@ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb 
 `$ psql`
 `$ CREATE DATABASE mydb;`
 `$ \q`
+
+### Create pg table
+`CREATE TABLE tablename (
+  arg type
+)
