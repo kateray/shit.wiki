@@ -16,6 +16,9 @@
 `#{$sliderWidth}px`
 
 # Command Line
+### Write to zshrc
+`$ echo 'export WORKON_HOME=~/Envs' >> ~/.zshrc`
+
 ### Count words in file
 ```
 wc -l : Prints the number of lines in a file.
@@ -152,6 +155,8 @@ pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb 
 `$ \q`
 
 ### Create pg table
-`CREATE TABLE tablename (
-  arg type
+```
+CREATE TABLE tablename (
+  property type
 )
+```
