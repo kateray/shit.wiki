@@ -89,6 +89,10 @@ python -m ipykernel install --user --name=PROJ_NAME
 ### Install node module for dev env
 `npm install babel-loader --save-dev`
 
+# Yarn
+### Global install
+`yarn global add`
+
 # Sequelize
 ### Get it started
 
