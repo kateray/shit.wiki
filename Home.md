@@ -16,6 +16,9 @@
 `#{$sliderWidth}px`
 
 # Command Line
+### View history
+`$ history`
+
 ### Write to zshrc
 `$ echo 'export WORKON_HOME=~/Envs' >> ~/.zshrc`
 
