@@ -65,6 +65,8 @@ unzip FILE
 `Ctrl-F`
 ### page up
 `Ctrl-B`
+### paste without formatting
+`Shift + Option + Cmd + V`
 
 # Python
 ### Create new virtualenv
