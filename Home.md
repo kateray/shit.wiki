@@ -3,6 +3,8 @@
 `git clean -f`
 ### ...and directories
 `git clean -f -d`
+### Clean up commit history (squash multiple commits) on the same branch
+`git rebase -i HEAD~3`
 
 # Docker
 ### clean it up
