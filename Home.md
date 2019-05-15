@@ -41,6 +41,9 @@ unzip FILE
 ### Reload shell
 `source ~/.zshrc`
 
+### Look at response headers
+`curl -v 'https://www.aclu.org/careers_staging' > /dev/null`
+
 # Vim
 ### cut current line
 `dd`
